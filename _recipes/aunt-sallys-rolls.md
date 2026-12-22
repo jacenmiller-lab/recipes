@@ -15,7 +15,7 @@ sections:
       - { qty: 2,   unit: cup, item: milk }
       - { qty: 1/2, unit: cup, item: sugar, pantry: true }
       - { qty: 1,   unit: tsp, item: salt, pantry: true }
-      - { qty: 1/2, unit: cup, item: vegetable oil, note: "\"salad oil\" on the card", pantry: true }
+      - { qty: 1/2, unit: cup, item: Crisco shortening, note: "in place of the card's \"salad oil\"", pantry: true }
       - { qty: 2,   unit: "",  item: egg, note: beaten }
   - name: Yeast
     ingredients:
@@ -36,7 +36,7 @@ sections:
 
 ### Milk mixture
 
-1. In a saucepan on the stove, heat the milk, ½ cup sugar, salt and oil until steaming. Don't let it boil.
+1. In a saucepan on the stove, heat the milk, ½ cup sugar, salt and Crisco until steaming and the shortening has melted. Don't let it boil.
 2. Let it cool until lukewarm.
 
 ### Yeast
