@@ -11,7 +11,7 @@ source: Raddish Kids, "Brazilian Cheese Bread" (pão de queijo)
 equipment: [12-cup muffin pan, blender, small bowl, spatula, butter knife]
 ingredients:
   - { qty: 1,     unit: "",   item: egg }
-  - { qty: 1/3,   unit: cup,  item: vegetable oil, pantry: true }
+  - { qty: 1/3,   unit: cup,  item: olive oil, pantry: true }
   - { qty: 2/3,   unit: cup,  item: milk }
   - { qty: 1,     unit: tsp,  item: kosher salt, pantry: true }
   - { qty: 1 1/2, unit: cup,  item: tapioca flour }
