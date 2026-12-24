@@ -12,7 +12,7 @@ ingredients:
   - { qty: 1/4, unit: oz,   item: banana bread syrup, note: "Portland Syrups" }
   - { qty: 3,   unit: dash, item: brown butter fat wash, note: "Fee Brothers" }
   - { qty: 2,   unit: dash, item: black walnut bitters, note: "Fee Brothers" }
-  - { qty: "",  unit: "",   item: banana chip and/or ground cinnamon, note: for garnish }
+  - { qty: "",  unit: "",   item: banana chip and/or cinnamon stick, note: for garnish }
 ---
 
 # The Breadwinner
@@ -24,4 +24,4 @@ ingredients:
 1. Add the bourbon, banana bread syrup, brown butter fat wash and black walnut bitters to a mixing glass with ice.
 2. Stir until well chilled, about 20–30 seconds.
 3. Strain into a rocks glass over a large ice cube.
-4. Garnish with a banana chip, a dusting of cinnamon, or both.
+4. Garnish with a banana chip, a cinnamon stick, or both.
