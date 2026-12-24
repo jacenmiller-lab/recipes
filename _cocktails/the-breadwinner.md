@@ -9,9 +9,9 @@ source: Social media post (banana bread old fashioned); name ours
 equipment: [mixing glass, bar spoon, strainer, rocks glass, large ice cube]
 ingredients:
   - { qty: 2,   unit: oz,   item: 100-proof bourbon, note: "your favorite" }
-  - { qty: 1/4, unit: oz,   item: banana bread syrup }
-  - { qty: 3,   unit: dash, item: Fee Brothers Brown Butter Fat Wash }
-  - { qty: 2,   unit: dash, item: black walnut bitters }
+  - { qty: 1/4, unit: oz,   item: banana bread syrup, note: "Portland Syrups" }
+  - { qty: 3,   unit: dash, item: brown butter fat wash, note: "Fee Brothers" }
+  - { qty: 2,   unit: dash, item: black walnut bitters, note: "Fee Brothers" }
   - { qty: "",  unit: "",   item: banana chip and/or ground cinnamon, note: for garnish }
 ---
 
