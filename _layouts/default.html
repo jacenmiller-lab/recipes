@@ -13,7 +13,9 @@
   <link rel="apple-touch-icon" href="{{ '/assets/icon-180.png' | relative_url }}">
   <link rel="icon" type="image/png" href="{{ '/assets/icon-192.png' | relative_url }}">
   <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% assign build = site.time | date: '%s' %}
+  <meta name="build" content="{{ build }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ build }}">
 </head>
 <body>
   <header class="site-header">
@@ -22,5 +24,32 @@
   <main>
     {{ content }}
   </main>
+  <script>
+  // Home-screen web apps on iPhone hold on to old copies of the site. Each time the
+  // app opens or comes back to the front, check whether a newer version has been
+  // published and, if so, reload past any cached copy.
+  (function () {
+    var meta = document.querySelector('meta[name="build"]');
+    var mine = meta ? meta.content : "";
+    var url = "{{ '/build.txt' | relative_url }}";
+    function check() {
+      fetch(url + "?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.text() : ""; })
+        .then(function (latest) {
+          latest = (latest || "").trim();
+          if (latest && mine && latest !== mine) {
+            var u = new URL(location.href);
+            if (u.searchParams.get("v") === latest) return; // already tried; avoid a loop
+            u.searchParams.set("v", latest);
+            location.replace(u.toString());
+          }
+        })
+        .catch(function () {});
+    }
+    check();
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") check(); });
+    window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
+  })();
+  </script>
 </body>
 </html>
