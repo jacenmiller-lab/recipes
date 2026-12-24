@@ -2,7 +2,8 @@
 layout: default
 ---
 <article class="recipe">
-  <a class="back" href="{{ '/' | relative_url }}">← All recipes</a>
+  {% if page.collection == "cocktails" %}{% assign list_url = '/cocktails/' %}{% assign list_name = 'All cocktails' %}{% else %}{% assign list_url = '/food/' %}{% assign list_name = 'All recipes' %}{% endif %}
+  <a class="back" href="{{ list_url | relative_url }}">← {{ list_name }}</a>
   <h1>{{ page.title }}</h1>
 
   <ul class="meta">
@@ -13,7 +14,7 @@ layout: default
 
   {% if page.tags %}
   <ul class="tags">
-    {% for t in page.tags %}<li><a href="{{ '/' | relative_url }}?tag={{ t | url_encode }}">{{ t }}</a></li>{% endfor %}
+    {% for t in page.tags %}<li><a href="{{ list_url | relative_url }}?tag={{ t | url_encode }}">{{ t }}</a></li>{% endfor %}
   </ul>
   {% endif %}
 

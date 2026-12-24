@@ -19,11 +19,19 @@ collections:
   recipes:
     output: true
     permalink: /:name/
+  cocktails:
+    output: true
+    permalink: /cocktails/:name/
 
 defaults:
   - scope:
       path: ""
       type: recipes
+    values:
+      layout: recipe
+  - scope:
+      path: ""
+      type: cocktails
     values:
       layout: recipe
 

@@ -2,6 +2,10 @@
 
 Our recipe box, published with GitHub Pages at https://jacenmiller-lab.github.io/recipes/
 
+## Food and cocktails
+
+The home page has two buttons: **Food** (recipes in `_recipes/`) and **Cocktails** (recipes in `_cocktails/`). Both use the same file format below. For cocktails, a typical `makes` is `{ qty: 1, unit: drink }`, with amounts in `oz`, `dash` or `barspoon`.
+
 ## Adding a recipe
 
 Make a new file in `_recipes/`, named like `chicken-tacos.md` (lowercase, dashes). The file name becomes the page address. Copy this template:
